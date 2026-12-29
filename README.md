@@ -54,3 +54,7 @@ PlayCanvas does not publish a rule about inheritance. The advice to prefer compo
 ## Related skills
 
 PlayCanvas publishes [16 official skills](https://github.com/playcanvas/skills). They cover assets, models, animation, lights, shaders and draw calls. They do not cover the Editor. Install them together with this set.
+
+## License
+
+These skills use the [MIT License](LICENSE).
